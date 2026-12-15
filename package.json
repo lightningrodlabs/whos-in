@@ -33,7 +33,7 @@
     "build:happ:release": "npm run build:zomes && npm run optimize:zomes && hc app pack workdir --recursive"
   },
   "devDependencies": {
-    "@theweave/cli": "^0.16.0-rc.2",
+    "@theweave/cli": "^0.16.0-rc.14",
     "@holochain/hc-spin": "^0.700.1-rc.0",
     "concurrently": "^6.2.1",
     "rimraf": "^3.0.2",
